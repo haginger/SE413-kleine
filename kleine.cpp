@@ -12,6 +12,7 @@
 #include "PingPong.k"	// klang effect plugin implementing a stereo (ping-pong) delay
 
 //small comment - hello!
+//another comment
 
 int main(int argc, char** argv)
 {
