@@ -11,6 +11,8 @@
 #include "DX7.k"		// klang synth plugin emulating the Yamaha DX7
 #include "PingPong.k"	// klang effect plugin implementing a stereo (ping-pong) delay
 
+//small comment - hello!
+
 int main(int argc, char** argv)
 {
 	// create and configure the audio, synth, effect
